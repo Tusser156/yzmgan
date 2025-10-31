@@ -1,0 +1,14 @@
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+Pillow>=9.5.0
+scikit-image>=0.21.0
+tqdm>=4.65.0
+tensorboard>=2.13.0
+opencv-python>=4.8.0
+
+# 注意：对于Mac M4芯片（Apple Silicon），确保使用支持MPS的PyTorch版本
+# PyTorch 2.0+ 原生支持MPS，可以通过以下方式安装：
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# 或使用conda安装最新版本
+
